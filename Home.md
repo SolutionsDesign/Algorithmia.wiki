@@ -4,6 +4,6 @@ Here you'll find the documentation (which is a work in progress so it isn't comp
 
 Table of Contents
 
-* **What's Algorithmia?** Explains the background of what Algorithmia is and the purpose of the functionality. 
+* **[[What is Algorithmia?|What is Algorithmia?]]** Explains the background of what Algorithmia is and the purpose of the functionality. 
 * **Features at a glance** Describes in brief the features provided in Algorithmia and which classes are related to which feature.
 * 
