@@ -23,7 +23,7 @@ The Command/Undo/Redo system in Algorithmia is built using fine-grained helper c
 * Several data-structure classes in the [GeneralDataStructures folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/GeneralDataStructures) to offer undo/redo aware equivalents of known data-structures. 
 
 ###Graphs
-Algorithmia offers a variety of Graph data structures and algorithms: directed and non-directed graphs, as well as algorithms like Depth-First Search, Topological Sorting and Transitive Closure. The graph data-structure can be made undo/redo aware and Algorithmia also offers self-managing views on a graph to work with a sub-set of the graph through a _view_ without making a copy. 
+Algorithmia offers a variety of Graph data structures and algorithms: directed and non-directed graphs, as well as algorithms like Depth-First Search, Topological Sorting and Transitive Closure. The graph data-structure can be configured to be undo/redo aware and Algorithmia also offers self-managing views on a graph to work with a sub-set of the graph through a _view_ without making a copy. 
 
 The graph data-structure and related classes are implemented using names which are common in graph math and algorithms, e.g. 'Vertex' for graph node. 
 
