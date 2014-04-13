@@ -8,4 +8,5 @@ Table of Contents
 Explains the background of what Algorithmia is and the purpose of the functionality. 
 * **[[Features at a glance|Features at a glance]]**  
 Describes in brief the features provided in Algorithmia and which classes are related to which feature.
-* 
+
+_More soon_
