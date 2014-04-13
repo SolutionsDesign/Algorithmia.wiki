@@ -1,0 +1,35 @@
+Algorithmia has a variety of features, spread across many classes and methods. This page helps you get a high-level overview of what's offered and what classes are related to the functionality. Each feature is described more in detail elsewhere on this wiki.
+
+## Offered functionality
+###Sorting algorithms
+What's an algorithm library without a set of sorting algorithms? The algorithms offered by Algorithmia are all designed to sort in-place, which is different from the sorting mechanic in Linq to Objects. With Linq to Objects you enumerate over a data-structure and with .OrderBy(lambda) you sort the enumerated data. With the sort algorithms in Algorithmia you sort the data inside the enumerated data-structure without making a copy.
+
+The general advantage is that if you need to utilize the sorted data multiple times in different ways (e.g. by using a binary search) you don't have to create a new data-structure from the enumerated data returned by .OrderBy as you would with Linq to Objects. The sort algorithms offered have different characteristics so you can pick a suitable one for the data-set at hand. The system is extensible so you can add your own sort algorithm as well.
+
+**Related classes**
+* All classes in the [Sorting folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Sorting).
+
+###Heaps
+A heap is a specialized tree-based data structure that satisfies the heap property: If A is a parent node of B then the key of node A is ordered with respect to the key of node B with the same ordering applying across the heap. Either the keys of parent nodes are always greater than or equal to those of the children and the highest key is in the root node (this kind of heap is called a _max_ heap) or the keys of parent nodes are less than or equal to those of the children and the lowest key is in the root node (a _min_ heap).
+
+Algorithmia offers an implementation of one of the most efficient heap algorithms known: the [Fibonacci heap](https://en.wikipedia.org/wiki/Fibonacci_heap). The heaps implemented in Algorithmia can be both a min-heap and a max-heap, which gives great flexibility in applying the heaps. 
+
+**Related classes**
+* All classes in the [Heaps folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Heaps)
+* The [LinkedBucketList class](https://github.com/SolutionsDesign/Algorithmia/blob/master/SD.Tools.Algorithmia/GeneralDataStructures/LinkedBucketList.cs) which is needed for the Fibonacci heap implementation to have a better Linked List implementation than offered by the .NET framework.
+
+###Priority Queues
+A priority queue is an abstract data type which is like a regular queue or stack data structure, but where additionally each element has a "priority" associated with it. In a priority queue, an element with high priority is served before an element with low priority. If two elements have the same priority, they are served according to their order in the queue.
+
+In Algorithma, priority queues work with a Comparison class which dictates which element has priority over another element. Although priority queues can be built with Heaps, in Algorithmia they're not, however this might change in the future. Several different priority queues are provided.
+
+**Related classes**
+* All classes in the [PriorityQueues folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/PriorityQueues)
+
+###Graphs
+Algorithmia offers a variety of Graph data structures and algorithms: directed and non-directed graphs, as well as algorithms like Depth-First Search, Topological Sorting and Transitive Closure. The graph data-structure can be made undo/redo aware and Algorithmia also offers self-managing views on a graph to work with a sub-set of the graph through a _view_ without making a copy. 
+
+The graph data-structure and related classes are implemented using names which are common in graph math and algorithms, e.g. 'Vertex' for graph node. 
+
+**Related classes**
+* All classes in the [Graphs folder and subfolders](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Graphs)
