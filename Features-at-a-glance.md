@@ -22,6 +22,14 @@ The Command/Undo/Redo system in Algorithmia is built using fine-grained helper c
 * All classes in the [Commands folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Commands)
 * Several data-structure classes in the [GeneralDataStructures folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/GeneralDataStructures) to offer undo/redo aware equivalents of known data-structures. 
 
+###Graphs
+Algorithmia offers a variety of Graph data structures and algorithms: directed and non-directed graphs, as well as algorithms like Depth-First Search, Topological Sorting and Transitive Closure. The graph data-structure can be made undo/redo aware and Algorithmia also offers self-managing views on a graph to work with a sub-set of the graph through a _view_ without making a copy. 
+
+The graph data-structure and related classes are implemented using names which are common in graph math and algorithms, e.g. 'Vertex' for graph node. 
+
+**Related classes**
+* All classes in the [Graphs folder and subfolders](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Graphs)
+
 ###Heaps
 A heap is a specialized tree-based data structure that satisfies the heap property: If A is a parent node of B then the key of node A is ordered with respect to the key of node B with the same ordering applying across the heap. Either the keys of parent nodes are always greater than or equal to those of the children and the highest key is in the root node (this kind of heap is called a _max_ heap) or the keys of parent nodes are less than or equal to those of the children and the lowest key is in the root node (a _min_ heap).
 
@@ -38,14 +46,6 @@ In Algorithma, priority queues work with a Comparison class which dictates which
 
 **Related classes**
 * All classes in the [PriorityQueues folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/PriorityQueues)
-
-###Graphs
-Algorithmia offers a variety of Graph data structures and algorithms: directed and non-directed graphs, as well as algorithms like Depth-First Search, Topological Sorting and Transitive Closure. The graph data-structure can be made undo/redo aware and Algorithmia also offers self-managing views on a graph to work with a sub-set of the graph through a _view_ without making a copy. 
-
-The graph data-structure and related classes are implemented using names which are common in graph math and algorithms, e.g. 'Vertex' for graph node. 
-
-**Related classes**
-* All classes in the [Graphs folder and subfolders](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Graphs)
 
 ###Property Editing/Property bag
 Algorithmia contains a port (to .NET 3.5) of the PropertyBag class, [originally developed by Tony Allowat](http://www.codeproject.com/KB/miscctrl/bending_property.aspx). It can be used to build completely decoupled structures to bind to a property grid for easy editing without designing your code for that purpose. 
