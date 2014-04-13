@@ -46,3 +46,15 @@ The graph data-structure and related classes are implemented using names which a
 
 **Related classes**
 * All classes in the [Graphs folder and subfolders](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Graphs)
+
+###Property Editing/Property bag
+Algorithmia contains a port (to .NET 3.5) of the PropertyBag class, [originally developed by Tony Allowat](http://www.codeproject.com/KB/miscctrl/bending_property.aspx). It can be used to build completely decoupled structures to bind to a property grid for easy editing without designing your code for that purpose. 
+
+**Related classes**
+* All classes in the [PropertyEditing folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/GeneralDataStructures/PropertyEditing)
+
+###Miscellaneous functionality
+To build the data-structures for the main functionality, several additional data-structures have been created and they're also part of Algorithmia. Additionally, we added classes which we found very useful in general but which you can't find elsewhere, like the EventThrottler to handle a flood of events coming from all kinds of objects without making your application slow. Among these classes are method input validators, MultiValueDictionaries, Pair classes, Keyed lists, ErrorContainers for IDataErrorInfo implementations... They're described more in detail in their own section elsewhere in this documentation.
+
+**Related classes**
+* Most classes in the [GeneralDataStructures folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/GeneralDataStructures)
