@@ -9,6 +9,19 @@ The general advantage is that if you need to utilize the sorted data multiple ti
 **Related classes**
 * All classes in the [Sorting folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Sorting).
 
+###Command/Undo/Redo
+Algorithmia implements a full Command pattern system to make fully undo/redo aware software with minimal effort. The Command pattern is implemented in such a way that the software utilizing it doesn't need to know which commands to execute, it is designed to work in a decoupled, event-driven system, where commands can spawn new commands on-the-fly and which can be undone/redone in one go. 
+
+The core design difference between the common 'Command pattern' as described in the 'GoF' books and the implementation in Algorithmia is that in Algorithmia the _callee_ decides whether logic is undo/redo aware, not the _caller_: in Algorithmia setting a property can be an action which is undo/redo aware as the actual setting of the value inside the property is done through Commands; in the common Command pattern implementations, the set action of the property has to be done with a Command to make the action undo/redo aware. 
+
+Additionally, differently from the common Command pattern, in Algorithmia Commands executed through the action on the property (e.g. through event handlers) are seen as part of the command setting the property, without the requirement that the caller knows up front which commands will be executed, making it very easy to create undo/redo aware code. 
+
+The Command/Undo/Redo system in Algorithmia is built using fine-grained helper classes which are utilized in other data-structures throughout the library to make these data-structures undo/redo aware.
+
+**Related classes**
+* All classes in the [Commands folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/Commands)
+* Several data-structure classes in the [GeneralDataStructures folder](https://github.com/SolutionsDesign/Algorithmia/tree/master/SD.Tools.Algorithmia/GeneralDataStructures) to offer undo/redo aware equivalents of known data-structures. 
+
 ###Heaps
 A heap is a specialized tree-based data structure that satisfies the heap property: If A is a parent node of B then the key of node A is ordered with respect to the key of node B with the same ordering applying across the heap. Either the keys of parent nodes are always greater than or equal to those of the children and the highest key is in the root node (this kind of heap is called a _max_ heap) or the keys of parent nodes are less than or equal to those of the children and the lowest key is in the root node (a _min_ heap).
 
